@@ -24,3 +24,20 @@ Quelques exemples de dons :
 | **600€**       | 396€             | <font color="green">204€</font> |
 | **800€**       | 528€             | <font color="green">272€</font> |
 | **1000€**      | 660€             | <font color="green">340€</font> |
+
+# Mécènes
+
+**Devenez entreprise mécène du club d'échecs du JÉEN !**
+
+Reconnu association d'intérêt général, le JÉEN accompagne ses joueurs vers le haut niveau et démocratise la pratique des échecs à Paris. En soutenant notre club par le mécénat, votre entreprise contribue directement à :
+
+* **L'encadrement de nos jeunes talents** lors des compétitions par équipes avec l'appui d'un entraîneur dédié.
+* **Le financement des déplacements** de nos équipes premières évoluant en Nationale I (Adultes et Jeunes).
+* **L'organisation d'événements et de tournois** ouverts à tous les passionnés, quel que soit leur niveau.
+
+**Un engagement à fort impact et fiscalement avantageux**  
+Le mécénat d'entreprise vous ouvre droit à une réduction d'impôt sur les sociétés (IS) à hauteur de **60 %** du montant de votre don *(dans la limite de 20 000 € ou 5 ‰ du chiffre d'affaires annuel)* — soit un coût réel de seulement **400 € pour un don de 1 000 €**.
+
+Rejoignez l'aventure du JÉEN et associez l'image de votre entreprise aux valeurs de stratégie, de transmission et d'excellence du jeu d'échecs !
+
+[Consultez notre dossier complet]({static}/static/JEEN_Entreprises_V7.pdf)
