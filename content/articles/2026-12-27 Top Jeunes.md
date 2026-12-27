@@ -16,6 +16,7 @@ Après un moment de détente au baby-foot de l'hôtel, le 1er match nous oppose 
 Score final : 10-4.
 
 *Ronde 5 contre Mulhouse*
+
 Le 2e match nous oppose à Mulhouse, outsider de la compétition. Aristide perd sa 1ère partie mais se reprend avec une victoire expéditive à la 2e.
 Simon prend l'avantage dès la sortie d'ouverture et ramène l'équipe à 3-3 après 2h de jeu. Sur les autres échiquiers la tendance est bonne, et se concrétise avec 3 victoires maitrisées de Mario Bassam et Zayne, assurant une nette victoire de l'équipe 9-3.  
 Le score ne changera plus après les nulles de Paul et Lucas.
